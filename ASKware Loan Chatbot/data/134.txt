@@ -1,0 +1,31 @@
+------------------------------------------------------------ 
+Application no: 134
+STATUS : Pending
+Completed: yes
+loan for: Rawalpindi
+: 
+full name: Shery
+father's name: Waheed
+postal address: basdasda
+contact number: 03255383044
+email address: shery@gmail.com
+cnic: 1231231231231
+cnic expiry: 12/12/2025
+employment status: employed
+marital status: married
+dependents: 0
+annual income: 0
+existing loans: no
+average electricity bill: 123
+current bill: 1213
+referee 1 name: Awais
+referee 1 cnic: 1231231231321
+referee 1 cnic issue date: 12/12/2025
+referee 1 phone: 03255383044
+referee 1 email: awais@gmail.com
+referee 2 name: Aqsa
+referee 2 cnic: 1231231231231
+referee 2 cnic issue date: 12/12/2026
+referee 2 phone: 03255383044
+referee 2 email: aqsa@gmailc.pm
+------------------------------------------------------------ 

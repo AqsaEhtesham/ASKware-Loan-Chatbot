@@ -1,0 +1,18 @@
+------------------------------------------------------------ 
+Application no: Honda 70
+STATUS: Pending
+Completed: no
+loan for: Honda 70
+: 
+full name: Shery
+father's name: Waheeed
+postal address: qweqweqew
+contact number: 03255383044
+email address: billaars@gmail.com
+cnic: 1231231231321
+cnic expiry: 12/12/2025
+annual income: 0
+average electricity bill: 123
+current bill: 123
+existing loans: no
+------------------------------------------------------------ 

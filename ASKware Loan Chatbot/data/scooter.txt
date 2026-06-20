@@ -1,0 +1,4 @@
+Make#Model#DPC(KM)#CT(Hrs)#MS(KM/H)#Installments#Price#Down Payment
+Honda 70#2025#100#3#70#60#Rs 150,000#Rs 50,000
+Honda 150#2025#250#6#155#80#Rs 475,000#Rs 100,000
+Yamaha YBR#2025#175#5#180#75#Rs 380,000#Rs 90,000

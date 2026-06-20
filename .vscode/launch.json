@@ -1,0 +1,17 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run C++ Project (MSVC)",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/x64/Debug/ASKware Loan Chatbot.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/ASKware Loan Chatbot/data",
+            "environment": [],
+            "console": "externalTerminal",
+            "preLaunchTask": "Build with MSBuild"
+        }
+    ]
+}

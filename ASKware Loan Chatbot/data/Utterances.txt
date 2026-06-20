@@ -1,0 +1,10 @@
+Hi#Hello!.. Please press A if you want to apply for a loan. Press U if you want General Chat. Press X to exit
+Hello#Hi!.. Please press A if you want to apply for a loan. Press U if you want General Chat. Press X to exit
+AoA#WaS!.. Please press A if you want to apply for a loan. Press U if you want General Chat. Press X to exit
+Salam#Wa alaikum salam!.. Please press A if you want to apply for a loan. Press U if you want General Chat. Press X to exit
+*#Hi! I'll be happy to help.. Please press A if you want to apply for a loan. Press U if you want General Chat. Press X to exit
+A#Please select the category you want to apply for.. Press H for a home loan, C for a car loan, S for a scooter loan, P for a personal loan. Press X to exit
+U#Lets Start Chit Chat
+H#You are applying for a home loan. Please select area ( 1 - 12 )
+S#You are applying for a Scooter loan. Please select Scooter Option ( 1 - 3 )
+C#You are applying for a Car loan. Please select Car Option ( 1 - 4 )

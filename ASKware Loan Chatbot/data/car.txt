@@ -1,0 +1,5 @@
+Make#Model#Engine#Used#Manufac_Year#Installments#Price#Down Payment
+BMW#M5 package#4,395#No#2025#60#Rs 100,000,000#Rs 10,000,000
+HAVAL#H6 PHEV#1500#No#2025#60#Rs 15,000,000#Rs 4,500,000
+Honda#CIVIC Rs#1498#No#2025#60#Rs 12,200,000#Rs 4,000,000
+Toyata#Corolla Grande#1600#Yes#2022#60#Rs 7,500,000#Rs 2,200,000

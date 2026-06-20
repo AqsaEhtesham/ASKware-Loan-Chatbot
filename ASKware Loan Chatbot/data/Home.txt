@@ -1,0 +1,13 @@
+Area#Size#Installments#Price#Down Payment
+Lahore#5 Marla#60#10,000,000#1,000,000
+Karachi#5 Marla#48#9,500,000#2,000,000
+Multan#5 Marla#36#8,500,000#3,000,000
+Islamabad#10 Marla#60#18,000,000#1,800,000
+Hydrabad#10 Marla#48#17,500,000#1,750,000
+Jehlum#10 Marla#36#16,500,000#1,650,000
+GujraWala#15 Marla#60#10,000,000#1,000,000
+Narowal#15 Marla#48#9,500,000#2,000,000
+Rawalpindi#15 Marla#36#8,500,000#3,000,000
+Sahiwal#20 Marla#60#18,000,000#1,800,000
+Okara#20 Marla#48#17,500,000#1,750,000
+Kala Bagh#20 Marla#36#16,500,000#1,650,000
